@@ -32,7 +32,7 @@ def transform(x, y, z, rx, ry, rz, tx, ty, tz):
     
     return (x_world, y_world, z_world)
 
-x,y,z=map(int, input("Enter the object coordinates, seperated by spaces : ").split())
-rx,ry,rz=map(int, input("Enter the camera rotation in all three directions, seperated by spaces : ").split())
-tx,ty,tz=map(int, input("Enter the rover coordinates in world space, seperated by spaces : ").split())
+x,y,z=map(float, input("Enter the object coordinates, seperated by spaces : ").split())
+rx,ry,rz=map(float, input("Enter the camera rotation in all three directions, seperated by spaces : ").split())
+tx,ty,tz=map(float, input("Enter the rover coordinates in world space, seperated by spaces : ").split())
 print("The objects position in world frame is ",transform(x,y,z,rx,ry,rz,tx,ty,tz))
